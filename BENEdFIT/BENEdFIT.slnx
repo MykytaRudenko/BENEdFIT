@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/Solution Items/" />
+  <Project Path="BENEdFIT.Application/BENEdFIT.Application.csproj" Id="aeddfb80-dc2b-4fa8-8406-ab524e29eed8" />
+  <Project Path="BENEdFIT.Domain/BENEdFIT.Domain.csproj" Id="376355e7-75fe-4d22-a61f-53cb19024122" />
+  <Project Path="BENEdFIT.Infrastructure/BENEdFIT.Infrastructure.csproj" Id="4051db88-c786-4b8c-9866-c77d261ebc9e" />
+  <Project Path="BENEdFIT/BENEdFIT.WebAPI.csproj" />
+</Solution>
