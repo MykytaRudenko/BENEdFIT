@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="HRTool.Core/HRTool.Core.csproj" Id="c58ed593-4305-41ce-9c13-936e4ce1f8b2" />
+  <Project Path="HRTool/HRTool.csproj" />
+</Solution>

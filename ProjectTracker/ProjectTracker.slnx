@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="ProjectTracker.Core/ProjectTracker.Core.csproj" Id="c31ed252-648b-4eb8-b90c-4216a0ec8974" />
+  <Project Path="ProjectTracker/ProjectTracker.csproj" />
+</Solution>
